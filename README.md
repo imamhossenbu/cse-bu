@@ -1,12 +1,25 @@
-# React + Vite
+# BU CSE
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website for the CSE department, University of Barishal: courses, routines, admissions, faculty and gallery. Built with React.
 
-Currently, two official plugins are available:
+**Live:** https://cse-bu.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- Courses, class routine and academic calendar
+- Faculty, research, labs and publications
+- Admission, notices, clubs and alumni
+- Photo gallery and contact page
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech stack
+
+React, Vite, Tailwind CSS, Framer Motion, React Router
+
+## Run locally
+
+```bash
+git clone https://github.com/imamhossenbu/cse-bu.git
+cd cse-bu
+npm install
+npm run dev
+```
